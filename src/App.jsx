@@ -3,7 +3,6 @@ import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import HomePage from './pages/HomePage';
 import { ThemeProvider } from './hooks/useTheme';
-
 /**
  * Root Application Component.
  * Wraps the entire component tree in ThemeProvider for a single source of truth.
@@ -20,4 +19,5 @@ export default function App() {
       </div>
     </ThemeProvider>
   );
+}
 }
